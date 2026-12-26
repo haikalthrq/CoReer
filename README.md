@@ -1,3 +1,5 @@
+> **Fork Attribution & Individual Contribution (`haikalthrq`):** This repository is a personal fork of the team project [`niqooll/CoReer`](https://github.com/niqooll/CoReer). My verified contributions (18 commits in the upstream default branch, June 2025) focused on **deployment restructuring and ML/API service readiness**: reorganizing project/ML directories for deployment (`01f3390`, `7519330`, `8c0062b`), adding the Flask root status endpoint `/` (`5ee3f2d`), fixing similarity-score calculation output (`847cc41`), configuring Railway/port/non-debug execution (`ce109c4`, `b4b5625`, `2ec225a`), and documentation updates (`6a5a6ff`). Upstream issues and discussions remain tracked at `niqooll/CoReer`.
+
 # 🚀 CoReer - AI-Powered CV Job Matching System
 
 **CoReer** adalah platform cerdas yang menghubungkan pencari kerja dengan lowongan pekerjaan yang tepat menggunakan kekuatan **Machine Learning** dan **AI** 🤖. Sistem ini menganalisis CV secara otomatis dan memberikan rekomendasi pekerjaan yang paling sesuai berdasarkan keahlian, pengalaman, dan preferensi kandidat.
